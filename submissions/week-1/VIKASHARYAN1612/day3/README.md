@@ -20,4 +20,4 @@ For DeskFold, I wanted the visual direction to match the three traits from Day 2
   - Body Font: **Inter** (simple and easy to read for descriptions)
 
 ## Preview
-![DeskFold Inspiration Board Preview](preview.png)
+![DeskFold Inspiration Board Preview](preview.1.png)
