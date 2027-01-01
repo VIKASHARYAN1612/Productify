@@ -4,7 +4,7 @@
 - **GitHub Username:** VIKASHARYAN1612
 - **Everyday Object:** Compact cable and tech organizer pouch
 - **Brand Name:** DeskFold
-- **Figma Link:** TO_BE_ADDED
+- **Figma Link:** https://www.figma.com/design/dywiET8EeLLFjDIaK5TOci/DeskFold---Inspiration-Board--VIKASHARYAN1612-?node-id=1-2&t=uYvdlNj5CjIfwS71-0
 
 ## Visual Direction
 For DeskFold, I wanted the visual direction to match the three traits from Day 2: **Sorted, Practical, and Calm**.
@@ -18,3 +18,6 @@ For DeskFold, I wanted the visual direction to match the three traits from Day 2
 - **Typography:**
   - Heading Font: **Plus Jakarta Sans** (clean and modern for titles)
   - Body Font: **Inter** (simple and easy to read for descriptions)
+
+## Preview
+![DeskFold Inspiration Board Preview](preview.png)
